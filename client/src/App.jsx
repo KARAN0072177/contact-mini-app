@@ -18,7 +18,7 @@ import {
 import * as Dialog from "@radix-ui/react-dialog";
 import * as Toast from "@radix-ui/react-toast";
 
-const API_BASE = "http://localhost:5000/api/contacts";
+const API_BASE = import.meta.env.VITE_API_BASE_URL;
 
 function App() {
   const [contacts, setContacts] = useState([]);
